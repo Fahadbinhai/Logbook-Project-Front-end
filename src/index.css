@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+*{
+  font-family: 'Lora', serif;
+}
+
+:root {
+  --color-primary: #ffffff;
+  --color-secondary: #f5f5f5;
+  --card-color-1:#1A42FF;
+  --card-color-1-hover:#010FA7;
+}
