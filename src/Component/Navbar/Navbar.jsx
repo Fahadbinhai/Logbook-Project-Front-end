@@ -33,8 +33,8 @@ const Navbar = () => {
                         {links}
                     </ul>
                 </div>
-                {isHome ? <a style={{ fontFamily: '"Playwright Österreich", sans-serif', fontStyle: 'italic' }} className="btn btn-ghost text-xl italic ml-12 md:ml-0 text-white">FourPlay</a> :
-                    <a style={{ fontFamily: '"Playwright Österreich", sans-serif', fontStyle: 'italic' }} className="btn btn-ghost text-xl italic ml-12 md:ml-0 text-black">FourPlay</a>
+                {isHome ? <Link to='/' style={{ fontFamily: '"Playwright Österreich", sans-serif', fontStyle: 'italic' }} className="btn btn-ghost text-xl italic ml-12 md:ml-0 text-white">FourPlay</Link> :
+                    <Link to='/' style={{ fontFamily: '"Playwright Österreich", sans-serif', fontStyle: 'italic' }} className="btn btn-ghost text-xl italic ml-12 md:ml-0 text-black">FourPlay</Link>
                 }
             </div>
             <div className="navbar-center hidden lg:flex">

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const UserDashboard = () => {
     return (
@@ -9,7 +10,7 @@ const UserDashboard = () => {
                         <h2 className="card-title">Start a New Logbook</h2>
                         <p>Create a new logbook to record mess expenses, meals, and member contributions.</p>
                         <div className="card-actions justify-end">
-                            <button className="btn">+ New Logbook</button>
+                            <Link to="/createlogbook" className="btn">+ New Logbook</Link>
                         </div>
                     </div>
                 </div>
@@ -19,7 +20,7 @@ const UserDashboard = () => {
                         <h2 className="card-title">Existing Records</h2>
                         <p>View and manage all your mess account records.</p>
                         <div className="card-actions justify-end">
-                            <button className="btn">Buy Now</button>
+                            <Link to="/logbooks" className="btn">Buy Now</Link>
                         </div>
                     </div>
                 </div>
